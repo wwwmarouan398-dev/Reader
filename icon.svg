@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c7fb1"/>
+      <stop offset="55%" stop-color="#98c8df"/>
+      <stop offset="100%" stop-color="#e8d6a8"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6b2416"/>
+      <stop offset="100%" stop-color="#3b1109"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e7dcc4"/>
+      <stop offset="25%" stop-color="#fcf6e8"/>
+      <stop offset="100%" stop-color="#efe3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="46" fill="url(#sky)"/>
+  <circle cx="196" cy="58" r="26" fill="#fff0b8" opacity="0.92"/>
+  <path d="M0 168 Q68 134 140 162 T256 150 L256 256 L0 256 Z" fill="#4f7b38"/>
+  <rect x="0" y="182" width="256" height="74" fill="#6f4324"/>
+  <line x1="0" y1="210" x2="256" y2="210" stroke="#472814" stroke-width="3"/>
+  <polygon points="36,192 128,176 220,192 212,216 128,200 44,216" fill="url(#cover)"/>
+  <path d="M44 186 Q86 164 128 178 Q170 164 212 186 L206 204 Q168 186 128 198 Q88 186 50 204 Z" fill="url(#page)" stroke="#b39b74" stroke-width="2"/>
+  <line x1="128" y1="178" x2="128" y2="198" stroke="#c3ae8a" stroke-width="3"/>
+  <path d="M128 184 L128 228 L136 220 L144 228 L144 184 Z" fill="#a81d25"/>
+  <ellipse cx="196" cy="176" rx="18" ry="6" fill="#efeae0"/>
+  <rect x="182" y="152" width="28" height="24" rx="5" fill="#f5f0e6"/>
+  <ellipse cx="196" cy="152" rx="14" ry="4" fill="#502a14"/>
+  <path d="M190 142 Q186 130 194 122" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <path d="M202 140 Q208 128 200 118" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M36 92 Q66 56 104 82 Q72 104 36 92 Z" fill="#2d6822"/>
+  <path d="M220 100 Q192 70 164 90 Q188 112 220 100 Z" fill="#3a7c28"/>
+</svg>

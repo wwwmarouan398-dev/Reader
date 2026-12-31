@@ -1,0 +1,37 @@
+{
+  "title": "Sunlit Meadow",
+  "author": "CozyEpubReader3D Demo",
+  "chapters": [
+    {
+      "title": "I. Welcome Beneath the Oaks",
+      "blocks": [
+        "Sunlight drifts through the shifting canopy above this oak table, painting gentle pools of warmth across the open paper. Curl the edge of a page with your finger to feel it lift and sweep across the spine.",
+        "To load any of your own books, tap Open Book at the top left and pick an EPUB, TXT, MD, or HTML file stored on your phone. The reader automatically parses chapters, metadata, headings, and right-to-left Arabic scripts.",
+        "Drag anywhere outside the pages to orbit a full 360 degrees around the desk, the porcelain cup, the antique brass pen, and the swaying woodland meadow. Pinch with two fingers to zoom close into the grain of the leather and paper fibers."
+      ]
+    },
+    {
+      "title": "II. Morning Coffee & Nostalgia",
+      "blocks": [
+        "Rising wisps of steam curl silently beside the saucer, backlit by the warm morning sun. In the Graphics drawer you can shift effortlessly between Sunny Day, Golden Hour, and Misty Morning atmospheres.",
+        "If you prefer reading larger print or fitting more paragraphs per leaf, adjust A- and A+ at any moment—or drag the slider inside Graphics. Every page dynamically re-paginates while keeping your current chapter right in front of you.",
+        "A subtle motion-blur shader softens quick page flicks and rapid camera turns while keeping resting text razor-sharp at high viewport resolution. Toggle High Realism anytime to balance cinematic richness against battery life."
+      ]
+    },
+    {
+      "title": "III. قراءة هادئة تحت الأشجار",
+      "blocks": [
+        "مرحباً بك في قارئ الكتب الثلاثي الأبعاد. صُمم هذا المشهد ليمنحك تجربة قراءة مريحة ودافئة وسط الطبيعة، مع أصوات الرياح الناعمة وتقليب الصفحات الواقعي.",
+        "يدعم التطبيق ملفات EPUB و TXT العربية والإنجليزية تلقائياً، كما يضبط اتجاه القراءة من اليمين إلى اليسار عندما يتعرف على النص العربي داخل الكتاب.",
+        "جرّب الآن الضغط على زر Open Book بالأعلى لاختيار أي كتاب من ذاكرة هاتفك، واستمتع بتغيير حجم الخط أو زاوية الكاميرا بحرية كاملة حول الطاولة."
+      ]
+    },
+    {
+      "title": "IV. Field Notes on Light",
+      "blocks": [
+        "Warm amber light bouncing off sunlit cream paper softens the darker edge near the leather spine. Across the clearing, green light reflected from the meadow gently kisses the underside of the oak apron.",
+        "When the breeze swells across the ridge, tall tufts of grass bow in waves, young leaves rustle softly overhead, and dappled shadows trade places across the ceramic rim. Turn this final page to feel the stack grow heavier beneath your left hand."
+      ]
+    }
+  ]
+}
